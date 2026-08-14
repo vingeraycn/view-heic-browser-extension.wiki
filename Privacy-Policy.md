@@ -6,7 +6,7 @@ View HEIC converts HEIC and HEIF images locally in your browser. Image contents 
 
 ## Data We Process
 
-With **Share basic usage data** enabled, View HEIC sends coarse product events with a randomly generated pseudonymous installation ID. Events may describe the extension version, feature entry point, conversion trigger, aggregate success and failure counts, coarse error category, duration, site-toggle state, and review-prompt action.
+With **Share basic usage data** enabled, View HEIC sends coarse product events with a randomly generated pseudonymous installation ID and a short-lived session ID. Events may describe the extension version, feature entry point, conversion trigger, aggregate success and failure counts, coarse error category, duration, site-toggle state, and review-prompt action.
 
 We do not collect image contents, image or page URLs, hostnames, file names, page contents, browsing history, form contents, account identifiers, advertising identifiers, precise location, or user-authored text.
 
