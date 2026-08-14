@@ -1,46 +1,39 @@
-### 插件隐私政策声明
+# View HEIC Privacy Policy
 
-感谢您使用我们的 Chrome 插件。本隐私政策声明解释了我们如何处理您的隐私以及插件的运作方式。
+**Effective:** August 14, 2026
 
-#### 插件功能
-我们的插件专门用于解决 Chrome 浏览器无法正常显示 HEIC 图像的问题。它只会检查页面中包含 HEIC 的图片，并将其转换为可以正常显示的图片。
+View HEIC converts HEIC and HEIF images locally in your browser. Image contents and converted files are never sent to our analytics service.
 
-#### 用户隐私
-我们非常重视用户的隐私。在插件运行的过程中，所有操作完全在本地进行。我们不收集、存储或分享任何用户数据。
+## Data We Process
 
-#### 开源代码
-为了确保透明度，我们已经将插件的代码开源在 [GitHub](https://github.com/vingeraycn/view-heic-browser-extension) 上。用户可以随时查看和检查代码，以确保其安全性和隐私保护。
+With **Share basic usage data** enabled, View HEIC sends coarse product events with a randomly generated pseudonymous installation ID. Events may describe the extension version, feature entry point, conversion trigger, aggregate success and failure counts, coarse error category, duration, site-toggle state, and review-prompt action.
 
-#### 免责声明
-尽管我们采取了严格的措施来确保您的隐私，我们无法对任何来自第三方的未经授权的访问负责。请您自行确保您的浏览器和计算机的安全。
+We do not collect image contents, image or page URLs, hostnames, file names, page contents, browsing history, form contents, account identifiers, advertising identifiers, precise location, or user-authored text.
 
-#### 联系我们
-如果您有任何关于隐私政策的问题或建议，请通过我们的 [GitHub](https://github.com/vingeraycn/view-heic-browser-extension/issues) 页面或通过[邮件](mailto:vingeray@gmail.com)与我们联系。
+## Purpose and Processors
 
-感谢您对我们的支持和信任。
+We use this information only to understand feature adoption, conversion reliability, release health, and product feedback. Events first pass through a View HEIC validation proxy hosted on Cloudflare and are then processed in Google Analytics.
 
----
+Network providers may necessarily process connection metadata such as IP addresses under their own terms. View HEIC does not add IP addresses to its analytics payload.
 
-### Privacy Policy Statement for Chrome Web Store Plugin
+## Your Control
 
-Thank you for using our Chrome plugin. This privacy policy statement explains how we handle your privacy and how the plugin operates.
+Basic usage data is enabled by default. You can turn it off at any time in the extension popup. Once disabled, View HEIC stops sending events, does not cache or later replay them, and deletes the local analytics installation ID and session state. Turning it on again creates a new ID that cannot be linked to data collected before opt-out.
 
-#### Plugin Functionality
-Our plugin is specifically designed to resolve the issue of HEIC images not displaying correctly in the Chrome browser. It only checks pages for HEIC images and converts them to images that can be displayed properly.
+## Retention
 
-#### User Privacy
-We take user privacy very seriously. During the operation of the plugin, all processes are conducted locally. We do not collect, store, or share any user data.
+The current Google Analytics property retains event-level data for 2 months and user-level data for up to 14 months, with the user-retention period reset by new activity. Google may retain aggregated standard-report data for longer. The local pseudonymous ID remains on your device until you disable basic usage data or remove the extension.
 
-#### Open Source Code
-To ensure transparency, we have made the plugin's code open source on [GitHub](https://github.com/vingeraycn/view-heic-browser-extension). Users can view and inspect the code at any time to ensure its security and privacy protection.
+## Sharing, Sale, and Changes
 
-#### Disclaimer
-While we have taken stringent measures to ensure your privacy, we cannot be responsible for any unauthorized access from third parties. Please ensure the security of your browser and computer.
+We do not sell analytics data or use it for advertising. We disclose it only to the processors named above as needed to operate product analytics, or when legally required.
 
-#### Contact Us
-If you have any questions or suggestions regarding this privacy policy, please contact us through our [GitHub](https://github.com/vingeraycn/view-heic-browser-extension/issues) page or [email](mailto:vingeray@gmail.com).
+We may revise this policy when the product or processors change. The effective date above identifies the current version.
 
-Thank you for your support and trust.
+## Open Source
 
----
+View HEIC is open source. You can inspect the implementation and privacy controls in the [GitHub repository](https://github.com/vingeraycn/view-heic-browser-extension).
 
+## Contact
+
+Questions can be filed in the project's [GitHub issue tracker](https://github.com/vingeraycn/view-heic-browser-extension/issues).
